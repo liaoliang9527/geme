@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="studio.watch.block" android:versionCode="37" android:versionName="2.26">
+<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+<application android:label="零点街区" android:icon="@drawable/icon" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen" android:hardwareAccelerated="true">
+<activity android:name=".Watch" android:screenOrientation="portrait" android:exported="true">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity>
+<provider android:name=".ApkProvider" android:authorities="studio.watch.block.apkprovider" android:exported="false" android:grantUriPermissions="true"/>
+</application></manifest>

@@ -1,0 +1,13 @@
+# Build artifacts & large binaries (avoid bloating GitHub repo)
+*.apk
+*.apk.idsig
+*.ipa
+*.zip
+*.gif
+*.keystore
+out/
+city/out/
+city/ios/build/
+generated_images/
+.DS_Store
+city/BlockZero-*.png
