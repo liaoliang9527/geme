@@ -37,4 +37,4 @@ cp -R "$appPath" "$outDir/Payload/BlockZero.app"
 ipaName="BlockZero-${verName}-unsigned.ipa"
 (cd "$outDir" && zip -qry "../$ipaName" Payload)
 ls -lh "$ipaName"
-echo "已生成未签名 IPA：$ipaName（可用 Sideloadly / AltStore / 爱思助手 / TrollStore 自签安装，或在 Xcode 中打开 BlockZero.xcodeproj 直接真机运行）"
+echo "已生成未签名 IPA：${ipaName}（可用 Sideloadly / AltStore / 爱思助手 / TrollStore 自签安装，或在 Xcode 中打开 BlockZero.xcodeproj 直接真机运行）"
